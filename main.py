@@ -3,7 +3,12 @@
 def suma_pares(numeros):
     # TODO: El alumno debe implementar la lógica aquí
     # Debe retornar la suma de los números pares de la lista
-    pass
+    suma: int = 0
+    for numero in numeros:
+        if numero %2 == 0:
+            suma += numero
+    
+    return suma
 
 if __name__ == "__main__":
     # 1. Leemos la entrada que inyectará el Autograder de GitHub
